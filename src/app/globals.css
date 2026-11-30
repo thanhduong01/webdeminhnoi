@@ -1,26 +1,54 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-be-vietnam-pro), ui-sans-serif, system-ui, sans-serif;
+  --color-parchment: #FAF6EE;
+  --color-parchment-warm: #F3EBDC;
+  --color-ink: #1E1412;
+  --color-ink-muted: #5A4B44;
+  --color-crimson: #8B151B;
+  --color-crimson-deep: #680E13;
+  --color-gold: #C98A00;
+  --color-gold-bright: #E5A800;
+  --color-linen: #E3D7C3;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  body {
+    background-color: #FAF6EE;
+    color: #1E1412;
+    font-family: var(--font-be-vietnam-pro), ui-sans-serif, system-ui, sans-serif;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Nền giấy dó di sản kèm họa tiết sóng nước cổ truyền rất mảnh (không đơn điệu solid) */
+.heritage-paper {
+  background-color: #FAF6EE;
+  background-image:
+    radial-gradient(at 14% 8%, rgba(229, 168, 0, 0.1) 0px, transparent 52%),
+    radial-gradient(at 88% 18%, rgba(139, 21, 27, 0.06) 0px, transparent 48%),
+    url("data:image/svg+xml,%3Csvg width='84' height='48' viewBox='0 0 84 48' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C98A00' stroke-opacity='0.085' stroke-width='0.9'%3E%3Cpath d='M0 24 A21 21 0 0 1 42 24 A21 21 0 0 1 84 24'/%3E%3Cpath d='M7 24 A14 14 0 0 1 35 24 M49 24 A14 14 0 0 1 77 24'/%3E%3Cpath d='M-21 48 A21 21 0 0 1 21 48 A21 21 0 0 1 63 48 A21 21 0 0 1 105 48'/%3E%3Cpath d='M-14 48 A14 14 0 0 1 14 48 M28 48 A14 14 0 0 1 56 48 M70 48 A14 14 0 0 1 98 48'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Nền gấm lụa Cố Đô cho các section màu kem ấm (#F3EBDC) */
+.heritage-brocade {
+  background-color: #F3EBDC;
+  background-image:
+    radial-gradient(at 82% 14%, rgba(229, 168, 0, 0.11) 0px, transparent 50%),
+    radial-gradient(at 12% 85%, rgba(139, 21, 27, 0.06) 0px, transparent 52%),
+    url("data:image/svg+xml,%3Csvg width='72' height='72' viewBox='0 0 72 72' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%238B151B' stroke-opacity='0.055' stroke-width='0.85'%3E%3Cpath d='M36 6 L66 36 L36 66 L6 36 Z'/%3E%3Ccircle cx='36' cy='36' r='11' stroke='%23C98A00' stroke-opacity='0.09'/%3E%3Ccircle cx='36' cy='36' r='2.5' fill='%23C98A00' fill-opacity='0.08'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Nền giấy ngà chấm hoa văn nhẹ cho các khu vực sáng */
+.heritage-ivory-pattern {
+  background-color: #FAF6EE;
+  background-image:
+    radial-gradient(at 85% 8%, rgba(229, 168, 0, 0.08) 0px, transparent 48%),
+    radial-gradient(at 10% 80%, rgba(139, 21, 27, 0.045) 0px, transparent 48%),
+    url("data:image/svg+xml,%3Csvg width='96' height='96' viewBox='0 0 96 96' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C98A00' stroke-opacity='0.07' stroke-width='0.85'%3E%3Cpath d='M48 12 Q60 36 84 48 Q60 60 48 84 Q36 60 12 48 Q36 36 48 12 Z'/%3E%3Ccircle cx='48' cy='48' r='4'/%3E%3C/g%3E%3C/svg%3E");
 }
