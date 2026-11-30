@@ -162,26 +162,36 @@ export const CERTIFICATIONS = [
     period: "Hiệu lực: 13/11/2025 – 13/11/2028",
     scope:
       "Hệ thống quản lý an toàn thực phẩm trong sơ chế, chế biến, bảo quản và kinh doanh sản phẩm từ dê.",
-    image: null as string | null,
+    image: "/images/cert-iso-22000.jpg" as string | null,
+  },
+  {
+    id: "attp",
+    slotCode: "IMG-CN-02",
+    code: "Chứng Nhận An Toàn Thực Phẩm",
+    number: "Số cấp: 09/2025/ATTP-NB",
+    period: "Hiệu lực đến: 27/06/2028",
+    scope:
+      "Cơ sở đủ điều kiện an toàn thực phẩm để sản xuất các sản phẩm từ thịt dê hun khói và kinh doanh thịt dê tươi.",
+    image: "/images/cert-attp.jpg" as string | null,
   },
   {
     id: "ocop",
-    slotCode: "IMG-CN-02",
+    slotCode: "IMG-CN-03",
     code: "Chứng Nhận OCOP 3 Sao",
-    number: "Sản phẩm đặc sản Cố Đô",
-    period: "Chương trình Mỗi xã một sản phẩm",
+    number: "Quyết định số: 1882/QĐ-UBND (18/12/2025)",
+    period: "Giá trị 36 tháng kể từ ngày cấp",
     scope:
-      "Được đánh giá và phân hạng chất lượng sản phẩm đặc trưng địa phương đạt chuẩn OCOP 3 sao.",
-    image: null as string | null,
+      "Sản phẩm Đùi dê hun khói của Công ty TNHH Minh Nội đạt phân hạng chất lượng OCOP 3 Sao cấp tỉnh năm 2025.",
+    image: "/images/cert-ocop-3sao.jpg" as string | null,
   },
   {
     id: "top10",
-    slotCode: "IMG-CN-03",
+    slotCode: "IMG-CN-04",
     code: "Top 10 Thương Hiệu Uy Tín 2025",
     number: "Quyết định số: 22/QĐ-BTC (10/10/2025)",
     period: "Thương hiệu Uy tín Hàng đầu Việt Nam 2025",
     scope:
       "Ghi nhận uy tín thương hiệu Dê Minh Nội thuộc Công ty TNHH Minh Nội trên thị trường Việt Nam.",
-    image: null as string | null,
+    image: "/images/cert-top10-2025.jpg" as string | null,
   },
 ] as const;
