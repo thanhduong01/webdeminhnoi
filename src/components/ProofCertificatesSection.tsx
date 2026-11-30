@@ -90,7 +90,7 @@ export function ProofCertificatesSection() {
               </p>
             </RevealBlock>
             <RevealMask delay={0.08} className="mt-2.5">
-              <h2 className="text-2xl font-bold tracking-tight text-[#1E1412] sm:text-4xl">
+              <h2 className="text-2xl font-bold leading-[1.26] tracking-tight text-[#1E1412] sm:text-4xl sm:leading-[1.22]">
                 Chứng nhận kiểm định & Uy tín thương hiệu
               </h2>
             </RevealMask>
@@ -162,10 +162,12 @@ export function ProofCertificatesSection() {
             >
               <div className="flex items-center justify-between gap-3 px-2 pb-3">
                 <div className="min-w-0">
-                  <p className="truncate text-sm font-bold text-[#1E1412] sm:text-base">
+                  <p className="truncate py-0.5 text-sm font-bold leading-normal text-[#1E1412] sm:text-base">
                     {selectedCert.code}
                   </p>
-                  <p className="truncate text-xs text-[#8B151B]">{selectedCert.number}</p>
+                  <p className="truncate py-0.5 text-xs leading-normal text-[#8B151B]">
+                    {selectedCert.number}
+                  </p>
                 </div>
                 <button
                   type="button"

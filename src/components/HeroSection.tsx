@@ -48,10 +48,10 @@ export function HeroSection() {
               <span>Đặc sản Cố Đô • Tết Đinh Mùi 2027</span>
             </motion.div>
 
-            <h1 className="mt-5 text-3xl font-extrabold tracking-tight text-[#1E1412] sm:text-5xl lg:text-[54px] lg:leading-[1.1]">
-              <span className="block overflow-hidden">
+            <h1 className="mt-5 text-3xl font-extrabold leading-[1.24] tracking-tight text-[#1E1412] sm:text-5xl sm:leading-[1.2] lg:text-[54px] lg:leading-[1.18]">
+              <span className="block overflow-hidden py-[0.14em] -my-[0.14em]">
                 <motion.span
-                  initial={{ y: "108%" }}
+                  initial={{ y: "115%" }}
                   animate={{ y: "0%" }}
                   transition={{ duration: 0.78, delay: 0.12, ease: LUXURY_EASE }}
                   className="block"
@@ -59,9 +59,9 @@ export function HeroSection() {
                   Đùi Dê Hun Khói
                 </motion.span>
               </span>
-              <span className="block overflow-hidden">
+              <span className="block overflow-hidden py-[0.14em] -my-[0.14em]">
                 <motion.span
-                  initial={{ y: "108%" }}
+                  initial={{ y: "115%" }}
                   animate={{ y: "0%" }}
                   transition={{ duration: 0.78, delay: 0.22, ease: LUXURY_EASE }}
                   className="block"

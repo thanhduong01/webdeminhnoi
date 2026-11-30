@@ -15,7 +15,7 @@ export function ClientMotionProvider({ children }: { children: React.ReactNode }
  * để IntersectionObserver luôn kích hoạt 100%, không bao giờ bị kẹt ẩn tiêu đề.
  */
 const maskChildVariants: Variants = {
-  hidden: { y: "100%", opacity: 0 },
+  hidden: { y: "115%", opacity: 0 },
   visible: {
     y: "0%",
     opacity: 1,
@@ -38,7 +38,7 @@ export function RevealMask({
       whileInView="visible"
       viewport={{ once: true, amount: "some" }}
       transition={{ delayChildren: delay }}
-      className={`overflow-hidden ${className}`}
+      className={`overflow-hidden pt-1 pb-3 -mt-1 -mb-3 ${className}`}
     >
       <motion.div variants={maskChildVariants}>{children}</motion.div>
     </motion.div>

@@ -232,7 +232,7 @@ export function PricingSection() {
               </p>
             </RevealBlock>
             <RevealMask delay={0.08} className="mt-2.5">
-              <h2 className="text-2xl font-bold tracking-tight text-[#1E1412] sm:text-4xl">
+              <h2 className="text-2xl font-bold leading-[1.26] tracking-tight text-[#1E1412] sm:text-4xl sm:leading-[1.22]">
                 Hai hình thức phục vụ rõ ràng từng quy cách
               </h2>
             </RevealMask>

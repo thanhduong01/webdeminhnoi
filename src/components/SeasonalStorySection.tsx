@@ -88,7 +88,7 @@ export function SeasonalStorySection() {
               </p>
             </RevealBlock>
             <RevealMask delay={0.08} className="mt-3">
-              <h2 className="text-2xl font-bold tracking-tight text-[#1E1412] sm:text-4xl sm:leading-tight">
+              <h2 className="text-2xl font-bold leading-[1.26] tracking-tight text-[#1E1412] sm:text-4xl sm:leading-[1.22]">
                 Tết Đinh Mùi — Quà biếu mang dấu ấn năm Dê
               </h2>
             </RevealMask>
